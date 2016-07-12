@@ -1,1 +1,1 @@
-Welcome to the transylvania wiki!
+Welcome to the Shade wiki!
